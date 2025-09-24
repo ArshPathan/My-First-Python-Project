@@ -1,0 +1,6 @@
+print("Welcome to the Club Name Generator")
+print("How are you ?" + input("Could you please help me with your name first"))
+city = input("Which City you grew up in ?\n")
+pet = input("What is your pet name\n")
+print("You can go with the name : " + city + " " + pet)
+input("press enter to exit....")
